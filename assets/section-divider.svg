@@ -1,0 +1,30 @@
+<svg width="900" height="18" viewBox="0 0 900 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes glidePulse {
+      0% { transform: translateX(-160px); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateX(920px); opacity: 0; }
+    }
+    .pulse-bar { animation: glidePulse 4.6s ease-in-out infinite; }
+  </style>
+  <defs>
+    <linearGradient id="pulseGrad" x1="0" y1="0" x2="140" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E84A7F" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E84A7F" stop-opacity="1"/>
+      <stop offset="82%" stop-color="#00D285" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#00D285" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="divClip">
+      <rect x="0" y="0" width="900" height="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#divClip)">
+    <line x1="0" y1="9" x2="900" y2="9" stroke="#262630" stroke-width="1"/>
+    <rect x="0" y="6" width="10" height="6" fill="#E84A7F"/>
+    <rect x="14" y="6" width="5" height="6" fill="#00D285"/>
+    <rect class="pulse-bar" x="0" y="8" width="140" height="2" fill="url(#pulseGrad)"/>
+    <rect x="890" y="6" width="10" height="6" fill="#262630"/>
+  </g>
+</svg>
