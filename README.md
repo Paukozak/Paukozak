@@ -34,9 +34,9 @@
   <tr>
     <td width="64%" valign="top">
       <br />
-      <strong>Hey, I'm Paula Kozak</strong> — an advanced <strong>Information Systems Engineering</strong> student based in Resistencia, Argentina.
+      <strong>Hey, I'm Paula Kozak</strong>, an advanced <strong>Information Systems Engineering</strong> student based in Resistencia, Argentina.
       <br /><br />
-      I care deeply about crafting software that feels alive: products with <strong>distinctive visual personality</strong> backed by <strong>rock-solid engineering</strong>, clean architecture, and thorough automated testing.
+      I care deeply about crafting software that feels alive, products with <strong>distinctive visual personality</strong> backed by <strong>rock-solid engineering</strong>, clean architecture, and thorough automated testing.
       <br /><br />
       Whether I'm mapping 11,000+ cultural spaces across Argentina with custom SVG cartography, building a deterministic chain-reaction puzzle engine inside Reddit, or grinding algorithmic problems for <strong>ICPC</strong>, I love sweating the details that turn working code into a memorable experience.
       <br /><br />
