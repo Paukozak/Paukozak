@@ -1,0 +1,188 @@
+<svg width="440" height="360" viewBox="0 0 440 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad2" x1="0" y1="0" x2="440" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111116"/>
+      <stop offset="100%" stop-color="#0B0B0F"/>
+    </linearGradient>
+    <radialGradient id="pinkGlow2" cx="74%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E84A7F" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#E84A7F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="greenGlow2" cx="84%" cy="32%" r="28%">
+      <stop offset="0%" stop-color="#00D285" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#00D285" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="previewClip2">
+      <rect x="12" y="12" width="416" height="162" rx="6"/>
+    </clipPath>
+  </defs>
+
+  <!-- Card Shell -->
+  <rect x="0.75" y="0.75" width="438.5" height="358.5" rx="10" fill="url(#bgGrad2)" stroke="#272732" stroke-width="1.2"/>
+
+  <!-- Preview Pane -->
+  <g clip-path="url(#previewClip2)">
+    <rect x="12" y="12" width="416" height="162" fill="#09090C"/>
+    <rect x="12" y="12" width="416" height="162" fill="url(#pinkGlow2)"/>
+    <rect x="12" y="12" width="416" height="162" fill="url(#greenGlow2)"/>
+
+    <!-- Warped Wireframe Grid -->
+    <g stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="0.8" fill="none">
+      <path d="M12 36 Q125 56 230 34 T428 46"/>
+      <path d="M12 64 Q130 84 235 62 T428 74"/>
+      <path d="M12 92 Q135 110 240 90 T428 102"/>
+      <path d="M12 120 Q140 136 245 118 T428 130"/>
+      <path d="M12 148 Q145 162 250 146 T428 156"/>
+      <path d="M68 12 Q82 92 60 174"/>
+      <path d="M128 12 Q142 92 120 174"/>
+      <path d="M188 12 Q200 92 182 174"/>
+      <path d="M248 12 Q256 92 242 174"/>
+      <path d="M308 12 Q314 92 302 174"/>
+      <path d="M368 12 Q374 92 362 174"/>
+    </g>
+
+    <!-- Thin White Editorial Geometric Frame around Pixel City Grid -->
+    <rect x="242" y="24" width="166" height="138" fill="none" stroke="#F0F0F0" stroke-opacity="0.45" stroke-width="0.9"/>
+
+    <!-- Stylized 8x7 Pixel City Grid (Retro Chain Reaction Visual) -->
+    <g transform="translate(263, 35)">
+      <!-- Row 0 -->
+      <rect x="0" y="0" width="13" height="13" fill="#1C1C24"/>
+      <rect x="16" y="0" width="13" height="13" fill="#23232E"/>
+      <rect x="32" y="0" width="13" height="13" fill="#15151C"/>
+      <rect x="48" y="0" width="13" height="13" fill="#23232E"/>
+      <rect x="64" y="0" width="13" height="13" fill="#1C1C24"/>
+      <rect x="80" y="0" width="13" height="13" fill="#00D285" fill-opacity="0.35" stroke="#00D285" stroke-width="0.8"/>
+      <rect x="96" y="0" width="13" height="13" fill="#00D285" fill-opacity="0.65"/>
+      <rect x="112" y="0" width="13" height="13" fill="#00D285" fill-opacity="0.35" stroke="#00D285" stroke-width="0.8"/>
+
+      <!-- Row 1 -->
+      <rect x="0" y="16" width="13" height="13" fill="#23232E"/>
+      <rect x="16" y="16" width="13" height="13" fill="#E84A7F" fill-opacity="0.35"/>
+      <rect x="32" y="16" width="13" height="13" fill="#E84A7F" fill-opacity="0.55"/>
+      <rect x="48" y="16" width="13" height="13" fill="#E84A7F" fill-opacity="0.35"/>
+      <rect x="64" y="16" width="13" height="13" fill="#15151C"/>
+      <rect x="80" y="16" width="13" height="13" fill="#00D285" fill-opacity="0.7"/>
+      <rect x="96" y="16" width="13" height="13" fill="#00D285"/>
+      <rect x="112" y="16" width="13" height="13" fill="#00D285" fill-opacity="0.55"/>
+
+      <!-- Row 2 (Explosion Ring) -->
+      <rect x="0" y="32" width="13" height="13" fill="#15151C"/>
+      <rect x="16" y="32" width="13" height="13" fill="#E84A7F" fill-opacity="0.7"/>
+      <rect x="32" y="32" width="13" height="13" fill="#F2638E"/>
+      <rect x="48" y="32" width="13" height="13" fill="#E84A7F" fill-opacity="0.75"/>
+      <rect x="64" y="32" width="13" height="13" fill="#E84A7F" fill-opacity="0.32"/>
+      <rect x="80" y="32" width="13" height="13" fill="#15151C"/>
+      <rect x="96" y="32" width="13" height="13" fill="#00D285" fill-opacity="0.4"/>
+      <rect x="112" y="32" width="13" height="13" fill="#1C1C24"/>
+
+      <!-- Row 3 (Road + Epicenter) -->
+      <rect x="0" y="48" width="13" height="13" fill="#121218"/>
+      <rect x="16" y="48" width="13" height="13" fill="#E84A7F" fill-opacity="0.85"/>
+      <rect x="32" y="48" width="13" height="13" fill="#FFFFFF"/>
+      <rect x="48" y="48" width="13" height="13" fill="#F2638E"/>
+      <rect x="64" y="48" width="13" height="13" fill="#E84A7F" fill-opacity="0.55"/>
+      <rect x="80" y="48" width="13" height="13" fill="#23232E"/>
+      <rect x="96" y="48" width="13" height="13" fill="#1C1C24"/>
+      <rect x="112" y="48" width="13" height="13" fill="#23232E"/>
+
+      <!-- Row 4 -->
+      <rect x="0" y="64" width="13" height="13" fill="#1C1C24"/>
+      <rect x="16" y="64" width="13" height="13" fill="#E84A7F" fill-opacity="0.45"/>
+      <rect x="32" y="64" width="13" height="13" fill="#E84A7F" fill-opacity="0.85"/>
+      <rect x="48" y="64" width="13" height="13" fill="#E84A7F" fill-opacity="0.65"/>
+      <rect x="64" y="64" width="13" height="13" fill="#E84A7F" fill-opacity="0.9"/>
+      <rect x="80" y="64" width="13" height="13" fill="#E84A7F" fill-opacity="0.45"/>
+      <rect x="96" y="64" width="13" height="13" fill="#15151C"/>
+      <rect x="112" y="64" width="13" height="13" fill="#1C1C24"/>
+
+      <!-- Row 5 -->
+      <rect x="0" y="80" width="13" height="13" fill="#23232E"/>
+      <rect x="16" y="80" width="13" height="13" fill="#1C1C24"/>
+      <rect x="32" y="80" width="13" height="13" fill="#E84A7F" fill-opacity="0.35"/>
+      <rect x="48" y="80" width="13" height="13" fill="#15151C"/>
+      <rect x="64" y="80" width="13" height="13" fill="#E84A7F" fill-opacity="0.5"/>
+      <rect x="80" y="80" width="13" height="13" fill="#23232E"/>
+      <rect x="96" y="80" width="13" height="13" fill="#1C1C24"/>
+      <rect x="112" y="80" width="13" height="13" fill="#15151C"/>
+
+      <!-- Target Crosshair Reticle over Epicenter -->
+      <rect x="12" y="28" width="53" height="53" fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1"/>
+      <line x1="38.5" y1="22" x2="38.5" y2="32" stroke="#FFFFFF" stroke-width="1"/>
+      <line x1="38.5" y1="77" x2="38.5" y2="87" stroke="#FFFFFF" stroke-width="1"/>
+      <line x1="6" y1="54.5" x2="16" y2="54.5" stroke="#FFFFFF" stroke-width="1"/>
+      <line x1="61" y1="54.5" x2="71" y2="54.5" stroke="#FFFFFF" stroke-width="1"/>
+    </g>
+
+    <text x="401" y="154" text-anchor="end" font-family="'SFMono-Regular', Consolas, monospace" font-size="8" fill="#71717A" letter-spacing="0.6">TICK 04 // DETERMINISTIC</text>
+
+    <!-- Top Badges Inside Preview -->
+    <rect x="24" y="24" width="84" height="20" rx="3" fill="#14141A" stroke="#E84A7F" stroke-opacity="0.65" stroke-width="0.9"/>
+    <text x="66" y="37" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="9" font-weight="700" fill="#F0F0F0" letter-spacing="0.8">PROJECT / 02</text>
+
+    <rect x="116" y="24" width="86" height="20" rx="3" fill="#1B1116" stroke="#E84A7F" stroke-opacity="0.55" stroke-width="0.9"/>
+    <text x="159" y="37" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="8.5" font-weight="700" fill="#F2638E" letter-spacing="0.5">HACKATHON</text>
+
+    <!-- Left Editorial Metrics -->
+    <text x="26" y="84" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#F2F2F2" letter-spacing="-0.8">12×12</text>
+    <text x="26" y="100" font-family="'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="700" fill="#E84A7F" letter-spacing="1.1">PIXEL CHAIN PUZZLE</text>
+    <text x="26" y="116" font-family="'SFMono-Regular', Consolas, monospace" font-size="8.5" fill="#8A8A98" letter-spacing="0.4">3 TOOLS · SERVER RE-SIMULATED</text>
+
+    <!-- Editorial Barcode -->
+    <g fill="#E5E5E5" fill-opacity="0.82" transform="translate(26, 134)">
+      <rect x="0" y="0" width="3" height="18"/>
+      <rect x="5" y="0" width="1" height="18"/>
+      <rect x="8" y="0" width="2" height="18"/>
+      <rect x="12" y="0" width="3" height="18"/>
+      <rect x="17" y="0" width="1" height="18"/>
+      <rect x="20" y="0" width="2" height="18"/>
+      <rect x="24" y="0" width="4" height="18"/>
+      <rect x="30" y="0" width="1" height="18"/>
+      <rect x="33" y="0" width="2" height="18"/>
+      <rect x="38" y="0" width="1" height="18"/>
+      <rect x="41" y="0" width="3" height="18"/>
+      <rect x="46" y="0" width="1.5" height="18"/>
+      <rect x="50" y="0" width="2" height="18"/>
+      <rect x="54" y="0" width="2" height="18"/>
+    </g>
+    <text x="90" y="146" font-family="'SFMono-Regular', Consolas, monospace" font-size="8" fill="#71717A" letter-spacing="0.8">DEVVIT // HONO</text>
+  </g>
+
+  <!-- Preview Pane Border -->
+  <rect x="12" y="12" width="416" height="162" rx="6" fill="none" stroke="#262630" stroke-width="1"/>
+
+  <!-- Card Content -->
+  <text x="22" y="204" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#F2F2F2" letter-spacing="-0.3">Destroy the City</text>
+  <text x="22" y="221" font-family="'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="600" fill="#E84A7F" letter-spacing="0.9">DAILY REDDIT GAME · GAME OF THE DAY HACKATHON</text>
+
+  <text x="22" y="245" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#B4B4C0">Daily 12×12 pixel chain-reaction puzzle built for Reddit</text>
+  <text x="22" y="263" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#B4B4C0">with a deterministic shared engine &amp; community heatmap.</text>
+
+  <!-- Tech Stack Tags -->
+  <g font-family="'SFMono-Regular', Consolas, monospace" font-size="9" font-weight="600" fill="#D4D4DC">
+    <rect x="22" y="280" width="76" height="22" rx="4" fill="#16161D" stroke="#2D2D3A" stroke-width="1"/>
+    <text x="60" y="294" text-anchor="middle">DEVVIT WEB</text>
+
+    <rect x="105" y="280" width="76" height="22" rx="4" fill="#16161D" stroke="#2D2D3A" stroke-width="1"/>
+    <text x="143" y="294" text-anchor="middle">TYPESCRIPT</text>
+
+    <rect x="188" y="280" width="48" height="22" rx="4" fill="#16161D" stroke="#2D2D3A" stroke-width="1"/>
+    <text x="212" y="294" text-anchor="middle">HONO</text>
+
+    <rect x="243" y="280" width="52" height="22" rx="4" fill="#16161D" stroke="#2D2D3A" stroke-width="1"/>
+    <text x="269" y="294" text-anchor="middle">REDIS</text>
+
+    <rect x="302" y="280" width="56" height="22" rx="4" fill="#16161D" stroke="#2D2D3A" stroke-width="1"/>
+    <text x="330" y="294" text-anchor="middle">VITEST</text>
+  </g>
+
+  <!-- Footer CTA Row -->
+  <rect x="22" y="316" width="156" height="28" rx="5" fill="#E84A7F"/>
+  <text x="100" y="334" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" fill="#0B0B0F" letter-spacing="0.6">VIEW REPOSITORY ↗</text>
+
+  <rect x="354" y="316" width="30" height="28" rx="5" fill="#16161D" stroke="#2D2D3A" stroke-width="1"/>
+  <text x="369" y="334" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" fill="#A1A1AA">&lt;/&gt;</text>
+
+  <rect x="390" y="316" width="28" height="28" rx="5" fill="#16161D" stroke="#E84A7F" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="404" y="334" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" fill="#E84A7F">↗</text>
+</svg>

@@ -1,0 +1,148 @@
+<svg width="440" height="360" viewBox="0 0 440 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad1" x1="0" y1="0" x2="440" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111116"/>
+      <stop offset="100%" stop-color="#0B0B0F"/>
+    </linearGradient>
+    <radialGradient id="pinkGlow1" cx="72%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#E84A7F" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#E84A7F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="greenGlow1" cx="62%" cy="62%" r="25%">
+      <stop offset="0%" stop-color="#00D285" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#00D285" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="previewClip1">
+      <rect x="12" y="12" width="416" height="162" rx="6"/>
+    </clipPath>
+  </defs>
+
+  <!-- Card Shell -->
+  <rect x="0.75" y="0.75" width="438.5" height="358.5" rx="10" fill="url(#bgGrad1)" stroke="#272732" stroke-width="1.2"/>
+
+  <!-- Preview Pane -->
+  <g clip-path="url(#previewClip1)">
+    <rect x="12" y="12" width="416" height="162" fill="#09090C"/>
+    <rect x="12" y="12" width="416" height="162" fill="url(#pinkGlow1)"/>
+    <rect x="12" y="12" width="416" height="162" fill="url(#greenGlow1)"/>
+
+    <!-- Warped Wireframe Grid (LILIUM aesthetic) -->
+    <g stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="0.8" fill="none">
+      <path d="M12 42 Q120 26 220 48 T428 38"/>
+      <path d="M12 68 Q130 50 230 74 T428 62"/>
+      <path d="M12 94 Q135 80 235 102 T428 90"/>
+      <path d="M12 120 Q140 108 240 128 T428 118"/>
+      <path d="M12 146 Q145 138 245 154 T428 148"/>
+      <path d="M68 12 Q52 90 76 174"/>
+      <path d="M128 12 Q112 92 138 174"/>
+      <path d="M188 12 Q178 94 198 174"/>
+      <path d="M248 12 Q242 92 256 174"/>
+      <path d="M308 12 Q304 92 316 174"/>
+      <path d="M368 12 Q364 92 376 174"/>
+    </g>
+
+    <!-- Editorial Thin White Geometric Frame around Argentina Map -->
+    <rect x="242" y="24" width="166" height="138" fill="none" stroke="#F0F0F0" stroke-opacity="0.45" stroke-width="0.9"/>
+    <rect x="228" y="88" width="66" height="62" fill="none" stroke="#F0F0F0" stroke-opacity="0.28" stroke-width="0.8"/>
+
+    <!-- Chromatic Emerald Accent Square (LILIUM motif) -->
+    <rect x="282" y="88" width="24" height="24" fill="#00D285" fill-opacity="0.16" stroke="#00D285" stroke-width="1"/>
+    <line x1="282" y1="100" x2="306" y2="100" stroke="#00D285" stroke-opacity="0.45" stroke-width="0.7"/>
+    <line x1="294" y1="88" x2="294" y2="112" stroke="#00D285" stroke-opacity="0.45" stroke-width="0.7"/>
+
+    <!-- Stylized Cartographic Silhouette of Argentina -->
+    <g transform="translate(274, 24) scale(0.95)">
+      <path d="M40 8 L58 10 L70 18 L77 16 L84 22 L75 30 L74 42 L68 50 L62 56 L66 64 L57 73 L49 77 L46 86 L40 94 L37 104 L32 114 L29 124 L26 132 L34 136 L27 141 L21 135 L20 123 L22 108 L20 94 L23 80 L25 66 L26 52 L28 38 L31 24 Z"
+            fill="#1D1017" stroke="#E84A7F" stroke-width="1.4" stroke-linejoin="round"/>
+      <!-- Cultural Density Nodes & Radar Rings -->
+      <circle cx="64" cy="54" r="9" stroke="#E84A7F" stroke-opacity="0.35" stroke-width="0.9"/>
+      <circle cx="64" cy="54" r="4" fill="#E84A7F"/>
+      <circle cx="64" cy="54" r="1.6" fill="#FFFFFF"/>
+
+      <circle cx="48" cy="44" r="6" stroke="#E84A7F" stroke-opacity="0.3" stroke-width="0.8"/>
+      <circle cx="48" cy="44" r="2.8" fill="#F2638E"/>
+
+      <circle cx="62" cy="28" r="5" stroke="#00D285" stroke-opacity="0.55" stroke-width="0.9"/>
+      <circle cx="62" cy="28" r="2.5" fill="#00D285"/>
+
+      <circle cx="35" cy="48" r="2.3" fill="#E84A7F"/>
+      <circle cx="45" cy="20" r="2.3" fill="#F2638E"/>
+      <circle cx="30" cy="86" r="2.2" fill="#00D285"/>
+      <circle cx="52" cy="68" r="2" fill="#F2638E"/>
+      <circle cx="29" cy="133" r="2.2" fill="#E84A7F"/>
+    </g>
+
+    <!-- Coordinates Micro-Text -->
+    <text x="401" y="154" text-anchor="end" font-family="'SFMono-Regular', Consolas, monospace" font-size="8" fill="#71717A" letter-spacing="0.6">34°S 64°W // AR</text>
+
+    <!-- Top Badges Inside Preview -->
+    <rect x="24" y="24" width="84" height="20" rx="3" fill="#14141A" stroke="#E84A7F" stroke-opacity="0.65" stroke-width="0.9"/>
+    <text x="66" y="37" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="9" font-weight="700" fill="#F0F0F0" letter-spacing="0.8">PROJECT / 01</text>
+
+    <rect x="116" y="24" width="60" height="20" rx="3" fill="#101815" stroke="#00D285" stroke-opacity="0.55" stroke-width="0.9"/>
+    <circle cx="127" cy="34" r="2.8" fill="#00D285"/>
+    <text x="151" y="37" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="8.5" font-weight="700" fill="#00D285" letter-spacing="0.6">LIVE</text>
+
+    <!-- Left Editorial Metrics -->
+    <text x="26" y="84" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#F2F2F2" letter-spacing="-0.8">11,000+</text>
+    <text x="26" y="100" font-family="'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="700" fill="#E84A7F" letter-spacing="1.1">CULTURAL SPACES</text>
+    <text x="26" y="116" font-family="'SFMono-Regular', Consolas, monospace" font-size="8.5" fill="#8A8A98" letter-spacing="0.4">24 JURISDICTIONS · INDEC 2022</text>
+
+    <!-- Editorial Barcode -->
+    <g fill="#E5E5E5" fill-opacity="0.82" transform="translate(26, 134)">
+      <rect x="0" y="0" width="2" height="18"/>
+      <rect x="4" y="0" width="1" height="18"/>
+      <rect x="7" y="0" width="3" height="18"/>
+      <rect x="12" y="0" width="1" height="18"/>
+      <rect x="15" y="0" width="2" height="18"/>
+      <rect x="20" y="0" width="4" height="18"/>
+      <rect x="26" y="0" width="1" height="18"/>
+      <rect x="29" y="0" width="2" height="18"/>
+      <rect x="33" y="0" width="1" height="18"/>
+      <rect x="36" y="0" width="3" height="18"/>
+      <rect x="41" y="0" width="2" height="18"/>
+      <rect x="45" y="0" width="1" height="18"/>
+      <rect x="49" y="0" width="3" height="18"/>
+      <rect x="54" y="0" width="1.5" height="18"/>
+    </g>
+    <text x="90" y="146" font-family="'SFMono-Regular', Consolas, monospace" font-size="8" fill="#71717A" letter-spacing="0.8">D3-GEO // SVG</text>
+  </g>
+
+  <!-- Preview Pane Border -->
+  <rect x="12" y="12" width="416" height="162" rx="6" fill="none" stroke="#262630" stroke-width="1"/>
+
+  <!-- Card Content -->
+  <text x="22" y="204" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#F2F2F2" letter-spacing="-0.3">CulturArg</text>
+  <text x="22" y="221" font-family="'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="600" fill="#E84A7F" letter-spacing="0.9">CULTURAL CARTOGRAPHY · CONTAR CON DATOS 2026</text>
+
+  <text x="22" y="245" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#B4B4C0">Interactive map of 11,000+ Argentine cultural spaces</text>
+  <text x="22" y="263" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#B4B4C0">crossed with INDEC population density &amp; 397 tests.</text>
+
+  <!-- Tech Stack Tags -->
+  <g font-family="'SFMono-Regular', Consolas, monospace" font-size="9" font-weight="600" fill="#D4D4DC">
+    <rect x="22" y="280" width="66" height="22" rx="4" fill="#16161D" stroke="#2D2D3A" stroke-width="1"/>
+    <text x="55" y="294" text-anchor="middle">REACT 19</text>
+
+    <rect x="95" y="280" width="76" height="22" rx="4" fill="#16161D" stroke="#2D2D3A" stroke-width="1"/>
+    <text x="133" y="294" text-anchor="middle">TYPESCRIPT</text>
+
+    <rect x="178" y="280" width="56" height="22" rx="4" fill="#16161D" stroke="#2D2D3A" stroke-width="1"/>
+    <text x="206" y="294" text-anchor="middle">D3-GEO</text>
+
+    <rect x="241" y="280" width="68" height="22" rx="4" fill="#16161D" stroke="#2D2D3A" stroke-width="1"/>
+    <text x="275" y="294" text-anchor="middle">TAILWIND</text>
+
+    <rect x="316" y="280" width="62" height="22" rx="4" fill="#16161D" stroke="#2D2D3A" stroke-width="1"/>
+    <text x="347" y="294" text-anchor="middle">ZUSTAND</text>
+  </g>
+
+  <!-- Footer CTA Row -->
+  <rect x="22" y="316" width="156" height="28" rx="5" fill="#E84A7F"/>
+  <text x="100" y="334" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" fill="#0B0B0F" letter-spacing="0.6">VIEW REPOSITORY ↗</text>
+
+  <rect x="354" y="316" width="30" height="28" rx="5" fill="#16161D" stroke="#2D2D3A" stroke-width="1"/>
+  <text x="369" y="334" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" fill="#A1A1AA">&lt;/&gt;</text>
+
+  <rect x="390" y="316" width="28" height="28" rx="5" fill="#16161D" stroke="#00D285" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="404" y="334" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" fill="#00D285">↗</text>
+</svg>
