@@ -38,12 +38,6 @@
       <br /><br />
       I care deeply about crafting software that feels alive, products with <strong>distinctive visual personality</strong> backed by <strong>rock-solid engineering</strong>, clean architecture, and thorough automated testing.
       <br /><br />
-      Whether I'm mapping 11,000+ cultural spaces across Argentina with custom SVG cartography, building a deterministic chain-reaction puzzle engine inside Reddit, or grinding algorithmic problems for <strong>ICPC</strong>, I love sweating the details that turn working code into a memorable experience.
-      <br /><br />
-      <code>▸</code> <strong>Exploring:</strong> Interactive data visualization, game/simulation engines &amp; expressive frontend systems<br />
-      <code>▸</code> <strong>Obsessed with:</strong> Type safety, deterministic logic, sharp typography &amp; high test coverage<br />
-      <code>▸</code> <strong>Open to:</strong> Collaborations, software engineering opportunities &amp; creative technical challenges
-      <br /><br />
     </td>
     <td width="36%" align="center" valign="middle">
       <img src="./assets/about-visual.png" alt="Editorial botanical graphic" width="250" />
