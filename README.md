@@ -1,8 +1,3 @@
-<!-- Animated Editorial Hero Banner -->
-<p align="center">
-  <img src="./assets/banner.svg" alt="I build software with personality, things that feel alive, ideas into real products, interfaces people enjoy and solutions that just work" width="100%" />
-</p>
-
 <!-- Social & Action Bar -->
 <p align="center">
   <a href="https://www.linkedin.com/in/paula-kozak/" target="_blank">
@@ -175,41 +170,41 @@
 
 **Languages**
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-0E0E12?style=for-the-badge&logo=typescript&logoColor=E84A7F" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-0E0E12?style=for-the-badge&logo=javascript&logoColor=F2F2F2" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-0E0E12?style=for-the-badge&logo=python&logoColor=00D285" alt="Python" />
-  <img src="https://img.shields.io/badge/C++-0E0E12?style=for-the-badge&logo=cplusplus&logoColor=F2F2F2" alt="C++" />
-  <img src="https://img.shields.io/badge/HTML5-0E0E12?style=for-the-badge&logo=html5&logoColor=E84A7F" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-0E0E12?style=for-the-badge&logo=css&logoColor=F2F2F2" alt="CSS3" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
 </p>
 
 **Frontend & Data Visualization**
 <p>
-  <img src="https://img.shields.io/badge/React_19-0E0E12?style=for-the-badge&logo=react&logoColor=00D285" alt="React" />
-  <img src="https://img.shields.io/badge/Vite-0E0E12?style=for-the-badge&logo=vite&logoColor=E84A7F" alt="Vite" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-0E0E12?style=for-the-badge&logo=tailwindcss&logoColor=F2F2F2" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/D3.js-0E0E12?style=for-the-badge&logo=d3&logoColor=E84A7F" alt="D3.js" />
-  <img src="https://img.shields.io/badge/Motion-0E0E12?style=for-the-badge&logo=framer&logoColor=F2F2F2" alt="Motion" />
-  <img src="https://img.shields.io/badge/Zustand-0E0E12?style=for-the-badge&logo=react&logoColor=E84A7F" alt="Zustand" />
+  <img src="https://img.shields.io/badge/React_19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/D3.js-F9A03C?style=for-the-badge&logo=d3&logoColor=white" alt="D3.js" />
+  <img src="https://img.shields.io/badge/Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Motion" />
+  <img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logo=react&logoColor=white" alt="Zustand" />
 </p>
 
 **Backend, Platforms & Storage**
 <p>
-  <img src="https://img.shields.io/badge/Hono-0E0E12?style=for-the-badge&logo=hono&logoColor=E84A7F" alt="Hono" />
-  <img src="https://img.shields.io/badge/Node.js-0E0E12?style=for-the-badge&logo=nodedotjs&logoColor=00D285" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Django-0E0E12?style=for-the-badge&logo=django&logoColor=00D285" alt="Django" />
-  <img src="https://img.shields.io/badge/Redis-0E0E12?style=for-the-badge&logo=redis&logoColor=E84A7F" alt="Redis" />
-  <img src="https://img.shields.io/badge/Reddit_Devvit-0E0E12?style=for-the-badge&logo=reddit&logoColor=F2F2F2" alt="Devvit Web" />
+  <img src="https://img.shields.io/badge/Hono-E36002?style=for-the-badge&logo=hono&logoColor=white" alt="Hono" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Reddit_Devvit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Devvit Web" />
 </p>
 
 **Testing, Tooling & Deployment**
 <p>
-  <img src="https://img.shields.io/badge/Vitest-0E0E12?style=for-the-badge&logo=vitest&logoColor=00D285" alt="Vitest" />
-  <img src="https://img.shields.io/badge/ESLint-0E0E12?style=for-the-badge&logo=eslint&logoColor=F2F2F2" alt="ESLint" />
-  <img src="https://img.shields.io/badge/Prettier-0E0E12?style=for-the-badge&logo=prettier&logoColor=E84A7F" alt="Prettier" />
-  <img src="https://img.shields.io/badge/Git-0E0E12?style=for-the-badge&logo=git&logoColor=E84A7F" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-0E0E12?style=for-the-badge&logo=githubactions&logoColor=F2F2F2" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Vercel-0E0E12?style=for-the-badge&logo=vercel&logoColor=F2F2F2" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" />
+  <img src="https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white" alt="ESLint" />
+  <img src="https://img.shields.io/badge/Prettier-F7B93E?style=for-the-badge&logo=prettier&logoColor=black" alt="Prettier" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
 </p>
 
 **Engineering Foundations**
