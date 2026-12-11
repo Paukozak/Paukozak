@@ -141,27 +141,6 @@
   </tr>
 </table>
 
-<details>
-  <summary><code>01</code> <strong>CulturArg</strong>: Architecture, data pipeline &amp; province view screenshot</summary>
-  <br />
-  <p align="center">
-    <img src="https://raw.githubusercontent.com/Paukozak/cultura-arg/main/docs/screenshots/provincia-espacios.png" alt="CulturArg province explorer screenshot" width="88%" />
-  </p>
-  <ul>
-    <li><strong>Data Pipeline:</strong> Cross-references <strong>11,000+ cultural spaces</strong> (SInCA) with Georef Argentina geometries and <strong>INDEC 2022 Census</strong> population data via custom Node ETL scripts (<code>@turf/simplify</code>, point-in-polygon resolution for CABA communes, automated data quality reporting).</li>
-    <li><strong>Frontend Engineering:</strong> Pure SVG choropleth mapping with <code>d3-geo</code> &amp; <code>d3-scale</code>, virtualized lists with <code>react-window</code>, <code>Zustand</code> state management, <code>Motion</code> transitions, responsive dark/light UI, and <strong>397 unit &amp; component tests</strong>.</li>
-  </ul>
-</details>
-
-<details>
-  <summary><code>02</code> <strong>Destroy the City</strong>: Deterministic engine &amp; anti-cheat architecture</summary>
-  <br />
-  <ul>
-    <li><strong>Deterministic Engine:</strong> Pure, zero-randomness integer simulation shared between client and server (<code>src/shared/sim/</code>). The <strong>Hono</strong> backend never trusts client scores: it validates tool placements and re-simulates every move server-side before storing results in <strong>Redis</strong>.</li>
-    <li><strong>Community &amp; Tooling:</strong> Features daily streaks, per-cell community placement heatmaps, share cards, bundle-leak guards (<code>check-bundles</code>), and an exhaustive puzzle solver validating every catalog day.</li>
-  </ul>
-</details>
-
 <p align="center">
   <img src="./assets/section-divider.svg" alt="" width="100%" />
 </p>
